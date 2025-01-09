@@ -40,7 +40,7 @@ Install the pre-built HMPV-GLUE dataset into the `gluetools-mysql` container:
 
 
 ```
-docker exec gluetools-mysql installGlueProject.sh HMPV_glue
+docker exec gluetools-mysql installGlueProject.sh hmpv_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
