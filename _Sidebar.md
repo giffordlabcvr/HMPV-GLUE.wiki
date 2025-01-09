@@ -1,18 +1,10 @@
 ## Overview & Installation
 
 1. **[Home](https://github.com/giffordlabcvr/HMPV-GLUE/wiki)**
-2. **[[Background]]**
-3. **[[Requirements]]**
-4. **[Native Installation](https://github.com/giffordlabcvr/HMPV-GLUE/wiki/Native-Installation)**
-5. **[Docker Installation](https://github.com/giffordlabcvr/HMPV-GLUE/wiki/Docker-Installation)**
-6. **[Usage](https://github.com/giffordlabcvr/HMPV-GLUE/wiki/Usage-Overview)**
-
-## Core Project
-
-1. **[[Schema Extensions]]**
-2. **[[Project Data]]**
-3. **[[Genotyping Tools]]**
-
+2. **[[Requirements]]**
+3. **[Native Installation](https://github.com/giffordlabcvr/HMPV-GLUE/wiki/Native-Installation)**
+4. **[Docker Installation](https://github.com/giffordlabcvr/HMPV-GLUE/wiki/Docker-Installation)**
+5. **[Usage](https://github.com/giffordlabcvr/HMPV-GLUE/wiki/Usage-Overview)**
 
 * * * * *
 
